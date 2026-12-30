@@ -2143,8 +2143,8 @@
         .map((lead, indice) => {
           const telefoneDigitos = lead.phone ? somenteDigitos(lead.phone) : '';
           // 'modal' = veio do popup de captura; qualquer outro valor (incluindo o
-          // legado 'contact', de antes da correção do fluxo) é o formulário do rodapé.
-          const origemLegivel = lead.source === 'modal' ? 'Modal' : 'Rodapé';
+          // legado 'contact', de antes da correção do fluxo) é o formulário da página.
+          const origemLegivel = lead.source === 'modal' ? 'Modal' : 'Formulário';
 
           return `
             <div class="cartao-mensagem">
